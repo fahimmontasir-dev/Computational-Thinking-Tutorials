@@ -1,0 +1,50 @@
+TUTORIAL 4: WEEK 7
+FOODEXPRESS ORDER SYSTEM
+
+1. BUG IDENTIFICATION
+
+The original program contained several errors:
+
+- The function definition in food_order.py was incomplete.
+- The import statement in main.py was missing.
+- The total calculation was not implemented.
+- The print statement had incorrect f-string formatting.
+- The main execution condition was written incorrectly.
+- The program did not validate customer input.
+- Invalid prices and quantities could cause errors or incorrect calculations.
+
+2. DEBUGGING AND FIXES
+
+The following corrections were made:
+
+- Created a food_order() function to calculate the total payment.
+- Imported the function into main.py.
+- Added the calculation: total = price * quantity.
+- Corrected the f-string to display the total payment with two decimal places.
+- Corrected the main execution condition.
+- Added input validation using try-except and ValueError.
+- Rejected non-positive prices and quantities.
+
+3. INPUT VALIDATION
+
+The program validates:
+- Price must be a valid positive number.
+- Quantity must be a valid positive whole number.
+- Invalid input displays an appropriate error message.
+
+4. PYTEST TESTING
+
+The test_food_order.py file contains six automated tests:
+
+- Test 1: RM10 × 2 = RM20.
+- Test 2: RM10 × 3 = RM30.
+- Test 3: RM20 × 5 = RM100.
+- Test 4: RM5 × 2 = RM10.
+- Test 5: Invalid price raises ValueError.
+- Test 6: Invalid quantity raises ValueError.
+
+5. CONCLUSION
+
+The FoodExpress program was debugged and improved by implementing input validation, error handling, and automated testing using pytest.
+
+The use of separate Python modules makes the program easier to maintain, test, and understand.
